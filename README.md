@@ -1,0 +1,1 @@
+# Praxisaufgabe-Frontend-Teaser-Sektion-mit-drei-Spalten
