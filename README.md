@@ -21,7 +21,7 @@ Ziel des Projekts war es, eine Webseite mit drei Karriere-Teasern für die Berei
 * Lokale Verknüpfung der Schriftart Inter.
 * Einhaltung der Vorgaben wie Ausgangslage, Inhalte der drei Karten, Gestaltung und Technische Vorgaben
 * Berücksichtigung der Tastaturbedienbarkeit durch gelbe Hervorhebungen. 
-* Gelb wurde gewählt, da es zur Unternehmensgestaltung passt und visuell gut erkennbar ist.
+* Gelb wurde gewählt, da es zur Unternehmensgestaltung passt und gut erkennbar ist.
 * Auswahl passender Bilder mit Bezug zum Unternehmen und den jeweiligen Karrierebereichen.
 
 
