@@ -1,0 +1,60 @@
+<!DOCTYPE html> 
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Anpassungen an verschiedene Bildschirmgrößen -->
+    <title>Karriere | JoussenKarliczek </title> <!--Tab-Bezeichnung --> 
+    <link rel="stylesheet" href="style.css"> <!-- Verknüpfung der CSS-Datei -->
+</head>
+
+<body>
+
+<header>
+  <h1 class="career__header_title">Karriere</h1> <!-- Kopfbereich der Webseite -->
+</header>
+
+<section> <!-- Drei Teaser-Karten -->
+  <!-- BEM-Struktur: career = Block 
+       career__card, career__image career__content career__title career__subtitle career__text career__button career__link = Elemente
+       Modifier wird nicht benötigt, da die Karten gleich gestaltet sind. -->
+
+  <article class="career__card" tabindex="0"> <!-- Erste Karte: Ausbildung --> <!-- Das Element ist über die Tab-Taste erreichbar. -->
+    <img class="career__image" src="assets/Bild_Nr.1.jpg" alt="Menschen am Schreibtisch" height="295px">
+
+    <div class="career__content"> <!-- Separater DIV-Container, damit das Bild keinen Innenabstand erhält. -->
+    <h2 class="career__title">Ausbildung</h2>
+    <h3 class="career__subtitle">Fachinformatiker/in Anwendungsentwicklung</h3>
+    <p class="career__text">Du lernst, wie Webseiten entstehen: von der Konzeption bis zur fertigen Umsetzung mit ACF, PHP, SCSS und JavaScript.</p>
+    <button class="career__button" >
+       <a class="career__link" href="https://www.j-k.de/kontakt/">Zur Ausbildung →</a><!-- Weiterleitung der Kontaktseite -->
+    </button>
+    </div>
+  </article>
+
+  <article class="career__card" tabindex="0"> <!-- Zweite Karte: Duales Studium -->
+    <img class="career__image" src="assets/Bild_Nr.2.jpg" alt="Arbeitsszene" height="295px">
+    <div class="career__content">
+    <h2 class="career__title">Duales Studium</h2>
+    <h3 class="career__subtitle">Wirtschaftsinformatik im Praxisverbund</h3>
+    <p class="career__text">Theorie an der Hochschule, Praxis im Team. Du arbeitest an echten Kundenprojekten und wächst von Anfang an mit.</p>
+   <button class="career__button" >
+       <a class="career__link" href="https://www.j-k.de/kontakt/">Zum Dualen Studium →</a>
+    </button>
+    </div>
+  </article>
+
+  <article class="career__card" tabindex="0"> <!-- Dritte Karte: Quereinstieg -->
+    <img class="career__image" src="assets/Bild_Nr.3.jpg" alt="Gespräch im Büro" height="295px">
+    <div class="career__content">
+    <h2 class="career__title">Quereinstieg</h2>
+    <h3 class="career__subtitle">Wechsel in die Webentwicklung</h3>
+    <p class="career__text">Du bringst Berufserfahrung mit und möchtest in die Webentwicklung? Wir begleiten dich mit einem strukturierten Einarbeitungsplan.</p>
+    <button class="career__button" >
+       <a class="career__link" href="https://www.j-k.de/kontakt/">Dein Quereinstieg →</a>
+    </button>
+    </div>
+</article>
+
+</section>
+</body>
+</html>

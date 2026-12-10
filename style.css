@@ -1,0 +1,112 @@
+body { /* Allgemeine Einstellungen der Webseite */
+  margin: 0;
+}
+
+header { /* Schwarzer Kopfbereich der Webseite */
+  background: #000000;
+  height: 150px;
+  margin: 0%;
+}
+
+.career__header_title { /* Hauptüberschrift im Kopfbereich */
+  font-family: "Inter", sans-serif; 
+  text-align: center;
+  color: white;
+  line-height: 150px;
+  margin: 0%;
+}
+ /* BEM-Struktur: career = Block 
+       career__card, career__image career__content career__title career__subtitle career__text career__button career__link = Elemente
+       Durch die Benennung lasssen sich die CSS-Klassen zuordnen. Modifier wird nicht benötigt, da die Karten gleich gestaltet sind. */
+
+section { /* Anordnung der Karten nebeneinander durch Flexbox. Die maximale Breite wird begrenzt und der Bereich zentriert. */
+  display: flex;
+   width: auto;
+  margin: 0 auto;
+  
+}
+@media (max-width: 992px) { /* Breakpoint bei 992px: Die Karten werden untereinander angeordnet und zentriert. */
+  section {
+    flex-direction: column;
+    align-items: center;
+  }
+  .career__card {   /* Kartenbreite auf kleineren Bildschirmen */
+  max-width: 700px;
+  }
+}
+
+.career__card { /* Gemeinsame Gestaltung aller drei Karriere */
+  flex: 1;
+  margin: 20px;
+  background: #FDF5EA;
+   border-radius: 25px 0 25px 25px;
+    
+}
+.career__card:focus-visible { /* Gelber Rahmen zur Hervorhebung der fokussierten Karte bei der Tastaturnavigation. */
+  outline: 4px solid yellow;
+  outline-offset: 4px;
+}
+
+
+.career__image { /* Einheitliche Bildgröße und Bildausrichtung der drei Karten */
+  width: 100%;
+  height: 295px;
+  object-fit: cover;
+  object-position: center top;
+  display: block;
+  border-radius: 25px 0 25px 25px;
+}
+
+.career__content{ /* Innenabstand nur für den Textbereich, damit das Bild die gesamte Kartenbreite ausfüllt. */
+padding: 32px;
+}
+
+@font-face { /* Lokale Verknüpfung der Schriftart Inter */
+    font-family: "Inter";
+    src: url("font/InterVariable.woff2");
+}
+
+.career__title{ /* Überschriften der drei Karten */
+  color: #003865;
+  font-family: "Inter", sans-serif; 
+  font-size: 28px; font-weight: bold; margin-bottom: 15px;
+}
+
+.career__subtitle{ /* Untertitel der drei Karten */
+  color: #003865;
+  font-family:sans-serif; 
+  font-size: 20px; font-weight: bold; 
+  margin-top: 0 ; margin-bottom: 10px;
+}
+
+.career__text{ /* Fließtexte der drei Karten */
+  color: #003865;
+  font-family: "Inter", sans-serif; 
+  font-size: 17px; line-height: 1.4; 
+  margin-top: 0; margin-bottom: 20px;
+}
+
+.career__button{ /* Gestaltung des Buttons */
+  border: 0;
+  line-height: 2.75;
+  padding: 0 20px;
+  font-size: 17px; font-weight: bold; 
+  text-align: center;
+  color: #ffffff;
+  border-radius: 25px 0 25px 25px;
+  background-color: #003865;
+}
+
+.career__button:focus-visible { /* Sichtbare Hervorhebung des Buttons */
+  outline: 4px solid yellow;
+   outline-offset: 4px;
+}
+
+ .career__link { /* Weiße Linkfarbe ohne Unterstreichung */
+ color: #ffffff;
+ text-decoration: none;
+ }
+
+ .career__link:focus-visible{ /* Sichtbare Hervorhebung des Links entfernt */
+outline: none;
+ }
